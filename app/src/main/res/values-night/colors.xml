@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft dark palette (no pure black) -->
+    <color name="sf_primary">#86D1BC</color>
+    <color name="sf_on_primary">#00382E</color>
+    <color name="sf_primary_container">#1F4E43</color>
+    <color name="sf_on_primary_container">#C7EFE4</color>
+    <color name="sf_secondary">#A7C3CF</color>
+    <color name="sf_secondary_container">#2D4A56</color>
+    <color name="sf_on_secondary_container">#D3E7F0</color>
+    <color name="sf_background">#111514</color>
+    <color name="sf_surface">#171C1A</color>
+    <color name="sf_on_surface">#DDE4E0</color>
+    <color name="sf_surface_variant">#3A4440</color>
+    <color name="sf_on_surface_variant">#BCC8C2</color>
+    <color name="sf_outline">#35403B</color>
+    <color name="sf_container">#1D2321</color>
+    <color name="sf_container_low">#161B19</color>
+    <color name="sf_container_high">#252C29</color>
+</resources>
